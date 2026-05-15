@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.63",
+    "ai": "^6.0.182",
+    "lucide-react": "^1.16.0",
+    "zod": "^4.4.3"
+  }
+}
